@@ -1,0 +1,5 @@
+packages:
+  "framer-motion": "For premium smooth scroll animations and reveals"
+  "clsx": "Utility for constructing className strings conditionally"
+  "tailwind-merge": "Utility to merge tailwind classes without style conflicts"
+  "lucide-react": "Clean, minimal SVG icons for services and UI"

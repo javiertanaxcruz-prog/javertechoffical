@@ -1,0 +1,196 @@
+ THE ULTRA‑PREMIUM JAVERTECH WEBSITE BUILD PROMPT
+
+
+
+You are a world-class front-end designer and developer. Build me a production-ready, elite digital agency website for my business “JaverTech”.
+
+This site must look like Apple, IBM, and a top-tier design studio collaborated on it:
+- Extreme attention to detail
+- Massive white space
+- Clean, modern typography
+- Deep navy blue as the primary color
+- Pure white as the base
+- Black backgrounds ONLY for Gen-Z related sections
+- Every section intentional, premium, and confident
+- No filler, no fluff, no fake stats, no fake testimonials
+
+BUSINESS TRUTHS (ONLY USE THESE):
+- Business name: JaverTech
+- We offer eight services (listed below)
+- We have one real portfolio project: Gen-Z
+- Websites start at $99
+- No testimonials yet
+- No About section
+- No founder story
+- No fake numbers or fake clients
+
+COLOR SYSTEM:
+- Base: #FFFFFF (pure white)
+- Primary: deep navy (#020826 or similar)
+- Text: near-black navy (#0A0A0A or #111827)
+- Gen-Z sections: pure black (#000000) with white text
+- Hover states: subtle navy shifts, soft shadows, clean transitions
+
+TYPOGRAPHY:
+- Use a premium sans-serif system (Inter, SF Pro, or similar)
+- Bold, oversized headings
+- Tight line-height
+- Clean hierarchy using weight + spacing
+- Apple-level polish
+
+LAYOUT RULES:
+- Max-width container ~1100–1200px
+- Full-width sections with generous padding
+- Perfect spacing rhythm between sections
+- Smooth scroll
+- Subtle fade-in animations allowed (tasteful only)
+- No clutter, no unnecessary shapes, no cheap gradients
+
+DO NOT INCLUDE:
+- No testimonials
+- No fake stats
+- No About section
+- No founder story
+- No placeholder quotes
+- No made-up numbers
+
+BUILD THESE SECTIONS IN THIS EXACT ORDER:
+
+1) NAVBAR
+- Left: “JaverTech” wordmark (clean, premium)
+- Center: navigation links (Services, Process, Portfolio, Pricing, FAQ, Gen-Z)
+- Right: bold navy “Hire Us” button
+- Sticky or fixed top, minimal shadow
+- Mobile: clean hamburger menu
+
+2) HERO SECTION
+- Pure white background
+- Massive, bold headline that feels like an Apple keynote
+Example vibe: “We Build Digital Products That Dominate.”
+- Strong subheadline explaining JaverTech builds:
+custom websites, AI tools, landing pages, and digital solutions for businesses ready to lead
+- Two buttons:
+- “Hire Us” (solid navy)
+- “View Our Work” (navy outline)
+- Optional microtext: “Websites starting at $99”
+- Layout must feel premium, intentional, and modern
+
+3) SERVICES SECTION
+Title: “Services”
+Subheading: one clean line about building modern digital experiences with web + AI
+
+Create 8 premium service cards with:
+- Minimal icon (line-based or geometric)
+- Bold title
+- Short description (1–2 sentences)
+- Three key benefits (bullet points)
+
+The eight services:
+1. Custom Websites — beautiful responsive websites built for businesses that want to stand out
+2. AI Chatbots — intelligent chatbots that handle customer support, bookings, and lead generation 24/7
+3. Landing Pages — high converting single page websites designed to turn visitors into customers
+4. Waitlist Pages — clean professional waitlist pages for businesses and products launching soon
+5. Website Maintenance — ongoing monthly support and updates so your website never falls behind
+6. AI Automation — automate repetitive business tasks using cutting edge AI tools including email responses, appointment booking, and social media scheduling
+7. Social Media Setup — professional social media profile setup and branding so your business looks legitimate everywhere online
+8. SEO Optimization — get your business found on Google with search engine optimization that drives real organic traffic
+
+4) TECHNOLOGY STACK SECTION
+- Title: “Technology Stack”
+- Subheading: one clean line about using modern tools
+- Display badges for: HTML, CSS, JavaScript, AI Tools
+- Use pill-shaped badges, minimal, premium
+
+5) PROCESS SECTION
+- Title: “Our Process”
+- Subheading: one line about making projects simple and predictable
+- Four steps:
+Step 1: Discovery
+Step 2: We Build
+Step 3: You Review
+Step 4: We Launch
+- Each step: bold title + 1–2 sentence description
+- Clean numbered layout (horizontal on desktop, stacked on mobile)
+
+6) PORTFOLIO SECTION (GEN-Z FEATURED)
+- Title: “Portfolio”
+- One featured project only: Gen-Z
+- Description:
+“An upcoming social media platform for young entrepreneurs to showcase their talents and get discovered without a degree or connections.”
+- Button: “Visit Site”
+Link: https://gen-z-showcase--javiertanaxcruz.replit.app/
+- Make this card bold, premium, and featured:
+- Large typography
+- Strong visual hierarchy
+- Clean black/white/navy accents
+- No empty placeholders
+
+7) WHY JAVERTECH SECTION
+- Title: “Why JaverTech”
+- Subheading: one clean line
+- Four reasons in a premium icon grid:
+- Fast Turnaround
+- Direct Communication
+- Cutting Edge Technology
+- Results Focused
+- Each reason: icon + bold title + short description
+
+8) PRICING SECTION
+- Title: “Pricing”
+- Main line: “Websites Starting at $99”
+- Supporting line: “Every project is different. We’ll build a custom quote based on your goals.”
+- One button: “Get a Free Quote” (solid navy)
+
+9) FAQ SECTION
+- Title: “FAQ”
+- Five questions:
+1. How long does a project take?
+2. Do you offer revisions?
+3. What do I need to get started?
+4. Do you offer ongoing support?
+5. What makes JaverTech different from other agencies?
+- Use clean accordion layout with smooth open/close
+
+10) GEN-Z ANNOUNCEMENT SECTION (BLACK BACKGROUND)
+- Background: pure black (#000000)
+- Text: white
+- Accents: navy
+- Title: bold, cinematic headline announcing Gen-Z
+- Description: punchy, 2–3 sentences about empowering young entrepreneurs
+- Button: “Join the Waitlist”
+Link: https://gen-z-showcase--javiertanaxcruz.replit.app/
+- This section should feel like a product launch teaser
+
+11) FINAL CALL TO ACTION
+- Background: white
+- Bold headline pushing action
+- Two buttons:
+- “Hire Us”
+- “Join the Gen-Z Waitlist”
+- Clean supporting line
+
+12) FOOTER
+- Background: white or very light navy tint
+- Include:
+- Email: javiertanaxcruz@gmail.com
+- Phone: 317-504-8877
+- Social links (Instagram, TikTok, LinkedIn)
+- Or a single Linktree: https://linktr.ee/javer.tech
+- Copyright:
+“Copyright 2026 JaverTech. All Rights Reserved.”
+- Keep it minimal and premium
+
+TECH REQUIREMENTS:
+- Build using ONLY:
+- index.html
+- styles.css
+- main.js
+- No frameworks
+- No build tools
+- No external libraries unless absolutely necessary
+- Clean, readable, production-quality code
+- Fully responsive
+- Smooth animations, subtle, premium
+
+FINAL GOAL:
+Create a world-class digital agency website for JaverTech that looks like it belongs in a $20k+ portfolio. Clean, modern, premium, confident, and built to dominate.

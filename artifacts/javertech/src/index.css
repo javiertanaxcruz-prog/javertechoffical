@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: 'Inter', sans-serif;
+
+  --color-background: hsl(0 0% 100%);      /* #FFFFFF */
+  --color-foreground: hsl(0 0% 4%);        /* #0A0A0A */
+  
+  --color-primary: hsl(230 90% 8%);        /* #020826 - Deep Navy */
+  --color-primary-foreground: hsl(0 0% 100%);
+  
+  --color-secondary: hsl(220 14% 96%);     /* Light Gray for subtle backgrounds */
+  --color-secondary-foreground: hsl(230 90% 8%);
+  
+  --color-muted: hsl(220 14% 96%);
+  --color-muted-foreground: hsl(220 9% 46%);
+  
+  --color-accent: hsl(230 90% 8%);
+  --color-accent-foreground: hsl(0 0% 100%);
+  
+  --color-border: hsl(220 13% 91%);
+  --color-input: hsl(220 13% 91%);
+  --color-ring: hsl(230 90% 8%);
+
+  --color-card: hsl(0 0% 100%);
+  --color-card-foreground: hsl(0 0% 4%);
+}
+
+:root {
+  --background: 0 0% 100%;
+  --foreground: 0 0% 4%;
+  --primary: 230 90% 8%;
+  --primary-foreground: 0 0% 100%;
+  --border: 220 13% 91%;
+  --radius: 1rem;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased selection:bg-primary/20 selection:text-primary;
+    scroll-behavior: smooth;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply tracking-tight text-balance;
+  }
+}
+
+/* Premium utilities */
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .glass-nav {
+    @apply bg-white/80 backdrop-blur-md border-b border-black/5;
+  }
+  .premium-shadow {
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.04);
+  }
+  .premium-shadow-hover {
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+  }
+}
